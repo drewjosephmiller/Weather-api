@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Website</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+
+    <div class="weather-container">
+
+        <h1>Weather Dashboard</h1>
+
+        <p>Search for the current weather!</p>
+
+        <div class="clock-container">
+            <h2 id="currentTime">00:00:00</h2>
+            <p id="currentDate">Loading date...</p>
+        </div>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter a city name..."
+            >
+
+            <button id="searchButton">
+                Search
+            </button>
+
+        </div>
+
+        <p id="message"></p>
+
+        <div class="weather-display">
+
+            <h2 id="cityName">Search for a city</h2>
+
+            <img
+                id="weatherImage"
+                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200"
+                alt="Weather"
+            >
+
+            <h1 id="temperature">--°C</h1>
+
+            <h2 id="weatherDescription">Weather Condition</h2>
+
+            <div class="weather-details">
+
+                <div>
+                    <h3>Humidity</h3>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div>
+                    <h3>Wind Speed</h3>
+                    <p id="windSpeed">-- km/h</p>
+                </div>
+
+                <div>
+                    <h3>Feels Like</h3>
+                    <p id="feelsLike">--°C</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>copyright notice drew/2026</p>
+    </footer>
+
+</body>
+</html>
